@@ -1,0 +1,84 @@
+<div class="demo-container">
+
+  <h2>Event Binding Demo</h2>
+
+  <!-- Click Event -->
+  <div class="section">
+    <h3>1. Click Event</h3>
+
+    <button (click)="handleClick()">
+      Click Me
+    </button>
+
+    <p>Click Count: {{ clickCount }}</p>
+  </div>
+
+  <!-- Input Event -->
+  <div class="section">
+    <h3>2. Input Event</h3>
+
+    <input
+      type="text"
+      (input)="handleInput($event)"
+      placeholder="Type something...">
+
+    <p>You typed: {{ inputText }}</p>
+  </div>
+
+  <!-- Mouse Event -->
+  <div class="section">
+    <h3>3. Mouse Move Event</h3>
+
+    <div
+      class="mouse-box"
+      (mousemove)="handleMouseMove($event)">
+
+      Gerakkan mouse di sini
+    </div>
+
+    <p>X: {{ mouseX }}</p>
+    <p>Y: {{ mouseY }}</p>
+  </div>
+
+  <!-- Keyboard Event -->
+  <div class="section">
+    <h3>4. Keyboard Event</h3>
+
+    <input
+      type="text"
+      (keydown)="handleKeydown($event)"
+      placeholder="Press keyboard">
+
+    <p>Last Key: {{ lastKey }}</p>
+  </div>
+
+  <!-- Checkbox Event -->
+  <div class="section">
+    <h3>5. Checkbox Event</h3>
+
+    <label>
+      <input
+        type="checkbox"
+        (change)="handleCheckbox($event)">
+
+      Accept Terms
+    </label>
+
+    <p>Checked: {{ isChecked }}</p>
+  </div>
+
+  <!-- Select Event -->
+  <div class="section">
+    <h3>6. Select Event</h3>
+
+    <select (change)="handleSelect($event)">
+      <option value="">-- Pilih --</option>
+      <option value="Angular">Angular</option>
+      <option value="React">React</option>
+      <option value="Vue">Vue</option>
+    </select>
+
+    <p>Selected: {{ selectedOption }}</p>
+  </div>
+
+</div>

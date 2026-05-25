@@ -1,0 +1,110 @@
+<div class="demo-container">
+
+  <h2>Two-Way Binding Demo</h2>
+
+  <!-- Username -->
+  <div class="section">
+
+    <h3>1. Username Binding</h3>
+
+    <input
+      type="text"
+      [(ngModel)]="username">
+
+    <p>Hello, {{ username }}</p>
+
+  </div>
+
+  <!-- Email -->
+  <div class="section">
+
+    <h3>2. Email Binding</h3>
+
+    <input
+      type="email"
+      [(ngModel)]="email">
+
+    <p>Email: {{ email }}</p>
+
+  </div>
+
+  <!-- Message -->
+  <div class="section">
+
+    <h3>3. Textarea Binding</h3>
+
+    <textarea
+      [(ngModel)]="message"
+      rows="4">
+
+    </textarea>
+
+    <p>Message Length: {{ message.length }}</p>
+
+  </div>
+
+  <!-- Number -->
+  <div class="section">
+
+    <h3>4. Number Binding</h3>
+
+    <input
+      type="number"
+      [(ngModel)]="quantity">
+
+    <p>Quantity: {{ quantity }}</p>
+
+  </div>
+
+  <!-- Checkbox -->
+  <div class="section">
+
+    <h3>5. Checkbox Binding</h3>
+
+    <label>
+
+      <input
+        type="checkbox"
+        [(ngModel)]="agreeTerms">
+
+      Agree Terms
+
+    </label>
+
+    <p>Agreed: {{ agreeTerms }}</p>
+
+  </div>
+
+  <!-- Select -->
+  <div class="section">
+
+    <h3>6. Select Binding</h3>
+
+    <select [(ngModel)]="selectedColor">
+
+      <option value="red">Red</option>
+
+      <option value="blue">Blue</option>
+
+      <option value="green">Green</option>
+
+    </select>
+
+    <p>Selected Color: {{ selectedColor }}</p>
+
+  </div>
+
+  <!-- Password -->
+  <div class="section">
+
+    <h3>7. Password Strength</h3>
+
+    <input
+      type="password"
+      [(ngModel)]="password">
+
+    <p>Password Strength: {{ passwordStrength }}</p>
+
+  </div>
+
+</div>

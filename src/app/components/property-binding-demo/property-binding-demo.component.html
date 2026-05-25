@@ -1,0 +1,82 @@
+<div class="demo-container">
+
+  <h2>Property Binding Demo</h2>
+
+  <!-- Image Binding -->
+  <div class="section">
+    <h3>1. Image Property Binding</h3>
+
+    <img [src]="imageUrl" width="150">
+  </div>
+
+  <!-- Button Binding -->
+  <div class="section">
+    <h3>2. Button Property Binding</h3>
+
+    <button [disabled]="buttonDisabled">
+      Submit
+    </button>
+  </div>
+
+  <!-- Input Binding -->
+  <div class="section">
+    <h3>3. Input Property Binding</h3>
+
+    <input
+      type="text"
+      [placeholder]="inputPlaceholder">
+  </div>
+
+  <!-- Style Binding -->
+  <div class="section">
+    <h3>4. Style Property Binding</h3>
+
+    <p [style.color]="currentColor">
+      Teks warna biru
+    </p>
+
+    <p [style.fontSize.px]="fontSize">
+      Font size 24px
+    </p>
+  </div>
+
+  <!-- Class Binding -->
+  <div class="section">
+    <h3>5. Class Binding</h3>
+
+    <div [class.active]="isActive">
+      Status Active
+    </div>
+  </div>
+
+  <!-- Progress -->
+  <div class="section">
+    <h3>6. Progress Binding</h3>
+
+    <progress [value]="progressValue" max="100"></progress>
+
+    <p>{{ progressValue }}%</p>
+  </div>
+
+  <!-- Dynamic Width -->
+  <div class="section">
+    <h3>7. Dynamic Width</h3>
+
+    <div
+      class="card"
+      [style.width.px]="cardWidth">
+
+      Card Width {{ cardWidth }}px
+    </div>
+  </div>
+
+  <!-- Profile -->
+  <div class="section">
+    <h3>8. User Profile</h3>
+
+    <img [src]="profileImage" width="100">
+
+    <p>{{ username }}</p>
+  </div>
+
+</div>

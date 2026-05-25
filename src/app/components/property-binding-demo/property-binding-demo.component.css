@@ -1,0 +1,30 @@
+.demo-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+h2 {
+  color: #e91e63;
+  text-align: center;
+}
+
+.section {
+  background: #fce4ec;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.active {
+  color: white;
+  background: green;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border: 2px solid #e91e63;
+}

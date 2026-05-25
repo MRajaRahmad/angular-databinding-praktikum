@@ -1,0 +1,66 @@
+<div class="todo-container">
+
+  <h1>Todo App Angular</h1>
+
+  <!-- Input Todo -->
+  <div class="todo-form">
+
+    <input
+      type="text"
+      [(ngModel)]="newTodo"
+      placeholder="Tambah todo...">
+
+    <button (click)="addTodo()">
+      Add
+    </button>
+
+  </div>
+
+  <!-- Todo List -->
+  <div class="todo-list">
+
+    <div
+      class="todo-item"
+      *ngFor="let todo of todos">
+
+      <label>
+
+        <input
+          type="checkbox"
+          [checked]="todo.completed"
+          (change)="toggleTodo(todo)">
+
+        <span
+          [style.text-decoration]="todo.completed ? 'line-through' : 'none'">
+
+          {{ todo.title }}
+
+        </span>
+
+      </label>
+
+      <button
+        class="delete-btn"
+        (click)="deleteTodo(todo.id)">
+
+        Delete
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- Statistik -->
+  <div class="stats">
+
+    <p>Total Todo: {{ todos.length }}</p>
+
+    <p>
+      Completed:
+      {{ todos.filter(t => t.completed).length }}
+    </p>
+
+  </div>
+
+</div>
